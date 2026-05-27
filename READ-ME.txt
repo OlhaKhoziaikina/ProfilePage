@@ -1,0 +1,39 @@
+Template Name: Resume Website Template
+Author Name: HTML Codex
+Author Website: https://htmlcodex.com
+About HTML Codex: HTML Codex is one of the top publishers of HTML templates, HTML landing pages, HTML email templates and HTML snippets in the world. Our every item is 100% FREE and always will be for your personal and commercial uses. You don�t need to have any registered account on HTML Codex to download any items. Read more at https://htmlcodex.com/about-us
+
+colors: #bbdaf0, rgb(224, 227, 237),
+    --colorDarkerBlue: #a2b5f5;
+    --colorBackgroundBlue: #bbdaf0;
+    --textColorBlack: black;
+    --textOnClickGrey: #3b3b3b;
+    --buttonBlue: #1742cf;
+
+     - zweite taste oben rechts
+    #9957c4 - violet
+    #c7e4b4 - gruen
+    #a66acd - violet
+    60C6EB - akwamarin
+    EBCA60 - yellow
+    RGB (64, 224, 208) - turkiz-blau
+    #ffdf4c - sonnengelb
+    #FFB6C1 - pastel korall Rosa
+    #3659b5 - dunkelblau
+    #87cefa - himmelblau
+    #81eb60 - lemongrün
+    #eb6081 - karmesinrot
+    RGB(235, 186, 96) - pastelorange
+
+
+$("#anzeigen").click(function () {
+         $(this).text("Mehr anzeigen");},
+         function(){
+         $(this).text("Weniger anzeigen");
+    })
+    $("#anzeigen").click(function () {
+        $("#neuesParagraph").slideToggle(300);
+    })
+    $(document).ready(function(){
+    $("#neueseParagraph").hide();
+    });
